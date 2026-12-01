@@ -1,0 +1,324 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #222222;
+}
+
+/* Navigation */
+
+.navbar {
+    height: 85px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #222;
+}
+
+.logo span,
+footer span {
+    color: #ea4c89;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a,
+.nav-buttons a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: #ea4c89;
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.signup {
+    background: #ea4c89;
+    color: white !important;
+    padding: 13px 22px;
+    border-radius: 25px;
+}
+
+/* Hero */
+
+.hero {
+    text-align: center;
+    padding: 90px 20px 75px;
+    background: #fff5f8;
+}
+
+.tag {
+    display: inline-block;
+    background: #ffe0ec;
+    color: #d63378;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.2;
+    margin: 25px 0;
+}
+
+.hero h1 span {
+    color: #ea4c89;
+}
+
+.hero p {
+    color: #777;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 550px;
+    margin: 0 auto 30px;
+}
+
+.search-box {
+    background: white;
+    padding: 8px;
+    border-radius: 40px;
+    display: flex;
+    max-width: 550px;
+    margin: auto;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.search-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 15px 20px;
+    font-size: 14px;
+    min-width: 0;
+}
+
+.search-box button {
+    background: #ea4c89;
+    border: none;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.popular {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 12px;
+}
+
+.popular span {
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    padding: 8px 14px;
+    color: #555;
+}
+
+/* Gallery */
+
+.gallery-section {
+    padding: 75px 7%;
+}
+
+.gallery-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.gallery-heading h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.gallery-heading p {
+    color: #888;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.card {
+    overflow: hidden;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+    border-radius: 15px;
+}
+
+.card-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5px;
+}
+
+.card-info h3 {
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.card-info p {
+    font-size: 12px;
+    color: #888;
+}
+
+.card-info span {
+    font-size: 13px;
+    color: #ea4c89;
+    font-weight: bold;
+}
+
+/* Join Section */
+
+.join-section {
+    background: #fff0f5;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.join-section h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.join-section p {
+    color: #777;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.join-btn {
+    display: inline-block;
+    background: #ea4c89;
+    color: white;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+/* Footer */
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+footer h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+footer p {
+    color: #ccc;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+footer .copyright {
+    margin-top: 25px;
+    font-size: 12px;
+    color: #888;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        height: auto;
+        padding: 20px;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-buttons {
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 65px 15px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-heading h2 {
+        font-size: 26px;
+    }
+
+    .join-section h2 {
+        font-size: 27px;
+    }
+}
